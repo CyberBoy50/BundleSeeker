@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bundleseeker"
+version = "1.0.0"
+description = "JavaScript bundle security scanner: secrets, DOM-XSS sinks, internal URLs, source maps — redacted-by-default reports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "CyberBoy50" }]
+keywords = ["javascript", "security", "secrets", "bundle", "scanner", "bug-bounty"]
+dependencies = []
+
+[project.scripts]
+bundleseeker = "bundleseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bundleseeker*"]
